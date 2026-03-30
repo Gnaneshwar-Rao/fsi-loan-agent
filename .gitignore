@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Sensitive Credentials
+.env
+service_account.json
+
+# Tool/Agent specific caches
+.adk/
+mcp_registry/
+
+# OS generated files
+.DS_Store
+Thumbs.db

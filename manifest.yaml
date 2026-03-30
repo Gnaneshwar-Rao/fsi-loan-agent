@@ -1,0 +1,14 @@
+version: 1
+agent:
+  name: sme_loan_agent
+  # This tells Agent Engine to look INSIDE the folder for your file
+  entrypoint: sme_loan_agent.agent:root_agent
+  # Ensure the ADK includes your registry
+  include:
+    - sme_loan_agent/**/*
+    - mcp_registry/**/*
+    - .env
+    - service_account.json
+    - requirements.txt
+runtime:
+  service_account: "gemini-sa@genai-at-work-485107.iam.gserviceaccount.com"
